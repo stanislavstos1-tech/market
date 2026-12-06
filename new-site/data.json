@@ -1,0 +1,1078 @@
+{
+  "company": {
+    "max": "https://max.ru/",
+    "brand": "ТИРАЖ",
+    "brandSuffix": "мерч-производство",
+    "legalName": "ООО «Тираж» (замените)",
+    "city": "Москва",
+    "address": "г. Москва, ул. Примерная, д. 1, стр. 2 (замените)",
+    "pickupNote": "Самовывоз по предварительной договорённости",
+    "hours": "Пн–Пт 10:00–19:00, Сб — по договорённости",
+    "phone": "+7 (495) 000-00-00",
+    "phoneHref": "+74950000000",
+    "email": "hello@example.ru",
+    "telegram": "tirazh_merch",
+    "whatsapp": "74950000000",
+    "site": "https://example.ru"
+  },
+  "requisites": {
+    "inn": "0000000000",
+    "kpp": "000000000",
+    "ogrn": "0000000000000",
+    "bank": "АО «Банк» (замените)",
+    "bik": "000000000",
+    "account": "40702810000000000000",
+    "corrAccount": "30101810000000000000"
+  },
+  "lead": {
+    "endpoint": "",
+    "maxFileMB": 25,
+    "allowedExt": [
+      "ai",
+      "eps",
+      "pdf",
+      "cdr",
+      "svg",
+      "png",
+      "jpg",
+      "jpeg",
+      "zip"
+    ]
+  },
+  "tiers": [
+    20,
+    50,
+    100,
+    300,
+    500,
+    1000,
+    3000
+  ],
+  "quickQty": [
+    20,
+    50,
+    100,
+    300,
+    500,
+    1000,
+    3000
+  ],
+  "sliderMax": 3000,
+  "express": {
+    "multiplier": 1.3,
+    "maxQty": 500,
+    "label": "Срочно — от 1 дня"
+  },
+  "leadTimeExtra": [
+    {
+      "fromQty": 1000,
+      "days": 3
+    },
+    {
+      "fromQty": 500,
+      "days": 2
+    },
+    {
+      "fromQty": 300,
+      "days": 1
+    }
+  ],
+  "methods": {
+    "screen": {
+      "name": "Шелкография",
+      "short": "Шелкография",
+      "desc": "Плотная стойкая краска, выгодна от 50 шт. Цена зависит от количества цветов.",
+      "perUnit": [
+        110,
+        85,
+        60,
+        40,
+        32,
+        26,
+        21
+      ],
+      "extraColorPerUnit": [
+        40,
+        30,
+        22,
+        15,
+        12,
+        10,
+        8
+      ],
+      "setupPerColor": 1500,
+      "maxColors": 6,
+      "setup": 0,
+      "minQty": 50,
+      "leadDays": 5,
+      "expressDays": 3,
+      "preview": "screen"
+    },
+    "dtf": {
+      "name": "DTF-печать",
+      "short": "DTF",
+      "desc": "Полноцветная печать без подготовки форм. Идеальна для малых тиражей и фото.",
+      "perUnit": [
+        260,
+        230,
+        200,
+        170,
+        150,
+        135,
+        120
+      ],
+      "setup": 0,
+      "minQty": 20,
+      "leadDays": 2,
+      "expressDays": 1,
+      "preview": "dtf"
+    },
+    "uv": {
+      "name": "УФ-печать",
+      "short": "УФ",
+      "desc": "Полноцвет по пластику, металлу, коже и дереву. Яркий, слегка рельефный отпечаток.",
+      "perUnit": [
+        150,
+        120,
+        95,
+        75,
+        65,
+        55,
+        48
+      ],
+      "setup": 0,
+      "minQty": 20,
+      "leadDays": 2,
+      "expressDays": 1,
+      "preview": "uv"
+    },
+    "engrave": {
+      "name": "Лазерная гравировка",
+      "short": "Гравировка",
+      "desc": "Вечное нанесение: не стирается и не выцветает. Монохром, тон материала.",
+      "perUnit": [
+        180,
+        150,
+        120,
+        95,
+        85,
+        75,
+        65
+      ],
+      "setup": 0,
+      "minQty": 20,
+      "leadDays": 2,
+      "expressDays": 1,
+      "preview": "engrave"
+    },
+    "embroidery": {
+      "name": "Вышивка",
+      "short": "Вышивка",
+      "desc": "Премиальный вид и тактильность. Цена — за логотип до 8 000 стежков (~8 см).",
+      "perUnit": [
+        320,
+        270,
+        230,
+        190,
+        170,
+        155,
+        140
+      ],
+      "setup": 2500,
+      "minQty": 20,
+      "leadDays": 5,
+      "expressDays": 3,
+      "preview": "embroidery"
+    },
+    "sublimation": {
+      "name": "Сублимация",
+      "short": "Сублимация",
+      "desc": "Краска внутри волокна или покрытия: полноцвет по всей поверхности, не трескается.",
+      "perUnit": [
+        120,
+        100,
+        80,
+        60,
+        52,
+        45,
+        40
+      ],
+      "setup": 0,
+      "minQty": 20,
+      "leadDays": 3,
+      "expressDays": 1,
+      "preview": "dtf"
+    }
+  },
+  "palettes": {
+    "textile": [
+      {
+        "name": "Белый",
+        "hex": "#F4F2EE"
+      },
+      {
+        "name": "Чёрный",
+        "hex": "#1B1B1D"
+      },
+      {
+        "name": "Графит",
+        "hex": "#3A3B3F"
+      },
+      {
+        "name": "Серый меланж",
+        "hex": "#B9B7B2"
+      },
+      {
+        "name": "Тёмно-синий",
+        "hex": "#1E2A44"
+      },
+      {
+        "name": "Бордо",
+        "hex": "#6B1E2A"
+      },
+      {
+        "name": "Хаки",
+        "hex": "#59603F"
+      },
+      {
+        "name": "Бежевый",
+        "hex": "#D9CBB2"
+      },
+      {
+        "name": "Красный",
+        "hex": "#C7352B"
+      },
+      {
+        "name": "Ярко-синий",
+        "hex": "#2350B4"
+      },
+      {
+        "name": "Зелёный",
+        "hex": "#2F6B4A"
+      },
+      {
+        "name": "Оранжевый",
+        "hex": "#E2702D"
+      }
+    ],
+    "lanyard": [
+      {
+        "name": "Чёрный",
+        "hex": "#1B1B1D"
+      },
+      {
+        "name": "Белый",
+        "hex": "#F4F2EE"
+      },
+      {
+        "name": "Тёмно-синий",
+        "hex": "#1E2A44"
+      },
+      {
+        "name": "Ярко-синий",
+        "hex": "#2350B4"
+      },
+      {
+        "name": "Голубой",
+        "hex": "#5AA2D8"
+      },
+      {
+        "name": "Красный",
+        "hex": "#C7352B"
+      },
+      {
+        "name": "Бордо",
+        "hex": "#6B1E2A"
+      },
+      {
+        "name": "Оранжевый",
+        "hex": "#E2702D"
+      },
+      {
+        "name": "Жёлтый",
+        "hex": "#E9C133"
+      },
+      {
+        "name": "Зелёный",
+        "hex": "#2F6B4A"
+      },
+      {
+        "name": "Фиолетовый",
+        "hex": "#5A3E8E"
+      },
+      {
+        "name": "Серый",
+        "hex": "#8E8C88"
+      }
+    ],
+    "card": [
+      {
+        "name": "Белый",
+        "hex": "#F4F2EE"
+      },
+      {
+        "name": "Чёрный",
+        "hex": "#1B1B1D"
+      },
+      {
+        "name": "Серебро",
+        "hex": "#C9CCD1"
+      },
+      {
+        "name": "Золото",
+        "hex": "#C9A458"
+      }
+    ],
+    "leather": [
+      {
+        "name": "Чёрный",
+        "hex": "#1B1B1D"
+      },
+      {
+        "name": "Тёмно-синий",
+        "hex": "#1E2A44"
+      },
+      {
+        "name": "Серый",
+        "hex": "#6F6E6B"
+      },
+      {
+        "name": "Бордо",
+        "hex": "#6B1E2A"
+      },
+      {
+        "name": "Коричневый",
+        "hex": "#6E4A33"
+      },
+      {
+        "name": "Бирюзовый",
+        "hex": "#2C7A7B"
+      },
+      {
+        "name": "Бежевый",
+        "hex": "#D9CBB2"
+      }
+    ],
+    "metal": [
+      {
+        "name": "Чёрный матовый",
+        "hex": "#202022"
+      },
+      {
+        "name": "Белый",
+        "hex": "#F1F0EC"
+      },
+      {
+        "name": "Сталь",
+        "hex": "#C9CCD1"
+      },
+      {
+        "name": "Тёмно-синий",
+        "hex": "#1E2A44"
+      },
+      {
+        "name": "Красный",
+        "hex": "#B8322A"
+      },
+      {
+        "name": "Зелёный",
+        "hex": "#2F6B4A"
+      }
+    ],
+    "bag": [
+      {
+        "name": "Натуральный",
+        "hex": "#E8DDC8"
+      },
+      {
+        "name": "Белый",
+        "hex": "#F4F2EE"
+      },
+      {
+        "name": "Чёрный",
+        "hex": "#1B1B1D"
+      },
+      {
+        "name": "Тёмно-синий",
+        "hex": "#1E2A44"
+      },
+      {
+        "name": "Хаки",
+        "hex": "#59603F"
+      },
+      {
+        "name": "Красный",
+        "hex": "#C7352B"
+      }
+    ],
+    "ceramic": [
+      {
+        "name": "Белый",
+        "hex": "#F6F5F2"
+      },
+      {
+        "name": "Чёрный",
+        "hex": "#1B1B1D"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "textile",
+      "code": "01",
+      "name": "Текстиль",
+      "title": "Футболки, худи и текстиль",
+      "desc": "Хлопок и футер плотностью 180–320 г/м². Печать и вышивка на груди, спине, рукаве."
+    },
+    {
+      "id": "badges",
+      "code": "02",
+      "name": "Бейджи и ланьярды",
+      "title": "Бейджи и ланьярды",
+      "desc": "Ленты для пропусков с вашим логотипом, пластиковые бейджи и закатные значки."
+    },
+    {
+      "id": "stationery",
+      "code": "03",
+      "name": "Канцелярия",
+      "title": "Блокноты, ежедневники, ручки",
+      "desc": "Ежедневники в обложке soft-touch и металлические ручки с гравировкой."
+    },
+    {
+      "id": "bags",
+      "code": "04",
+      "name": "Сумки",
+      "title": "Шопперы, рюкзаки, промо-сумки",
+      "desc": "Хлопковые шопперы для ивентов и городские рюкзаки для команды."
+    },
+    {
+      "id": "drinkware",
+      "code": "05",
+      "name": "Посуда и сувениры",
+      "title": "Термокружки, бутылки, кружки",
+      "desc": "Сталь с двойными стенками и керамика. Гравировка, УФ-печать, сублимация."
+    }
+  ],
+  "products": [
+    {
+      "image": "",
+      "description": "",
+      "id": "tshirt",
+      "category": "textile",
+      "shape": "tshirt",
+      "sku": "TX-180",
+      "name": "Футболка, хлопок 180 г/м²",
+      "spec": "100% хлопок · S–3XL · унисекс",
+      "blank": [
+        520,
+        480,
+        450,
+        420,
+        400,
+        380,
+        360
+      ],
+      "minQty": 20,
+      "palette": "textile",
+      "methods": [
+        "dtf",
+        "screen",
+        "embroidery"
+      ],
+      "maxPlacements": 3
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "hoodie",
+      "category": "textile",
+      "shape": "hoodie",
+      "sku": "TX-320",
+      "name": "Худи, футер с начёсом 320 г/м²",
+      "spec": "80% хлопок · капюшон, карман-кенгуру",
+      "blank": [
+        2100,
+        1950,
+        1850,
+        1750,
+        1680,
+        1600,
+        1520
+      ],
+      "minQty": 20,
+      "palette": "textile",
+      "methods": [
+        "embroidery",
+        "dtf",
+        "screen"
+      ],
+      "maxPlacements": 3
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "cap",
+      "category": "textile",
+      "shape": "cap",
+      "sku": "TX-CAP",
+      "name": "Бейсболка, 5 панелей",
+      "spec": "Хлопок твил · металлическая застёжка",
+      "blank": [
+        450,
+        420,
+        390,
+        360,
+        340,
+        320,
+        300
+      ],
+      "minQty": 20,
+      "palette": "textile",
+      "methods": [
+        "embroidery",
+        "dtf"
+      ],
+      "methodPrices": {
+        "embroidery": [
+          280,
+          240,
+          200,
+          170,
+          150,
+          135,
+          120
+        ]
+      },
+      "maxPlacements": 2
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "lanyard",
+      "category": "badges",
+      "shape": "lanyard",
+      "sku": "BL-20",
+      "name": "Ланьярд 20 мм с карабином",
+      "spec": "Полиэстер · длина 90 см · карабин",
+      "blank": [
+        140,
+        120,
+        95,
+        75,
+        65,
+        55,
+        48
+      ],
+      "minQty": 50,
+      "palette": "lanyard",
+      "methods": [
+        "sublimation",
+        "screen"
+      ],
+      "methodPrices": {
+        "sublimation": [
+          60,
+          45,
+          35,
+          25,
+          20,
+          16,
+          12
+        ],
+        "screen": [
+          50,
+          38,
+          28,
+          20,
+          16,
+          13,
+          11
+        ]
+      },
+      "maxPlacements": 1
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "badge",
+      "category": "badges",
+      "shape": "badgeCard",
+      "sku": "BL-PVC",
+      "name": "Бейдж пластиковый 86×54 мм",
+      "spec": "ПВХ 0,76 мм · прорезь под ланьярд",
+      "blank": [
+        90,
+        75,
+        60,
+        45,
+        40,
+        35,
+        30
+      ],
+      "minQty": 20,
+      "palette": "card",
+      "methods": [
+        "uv",
+        "engrave"
+      ],
+      "methodPrices": {
+        "uv": [
+          70,
+          55,
+          40,
+          30,
+          25,
+          20,
+          16
+        ],
+        "engrave": [
+          90,
+          70,
+          55,
+          42,
+          36,
+          30,
+          26
+        ]
+      },
+      "maxPlacements": 2
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "pin",
+      "category": "badges",
+      "shape": "pin",
+      "sku": "BL-PIN56",
+      "name": "Значок закатной Ø 56 мм",
+      "spec": "Металл + плёнка · булавка",
+      "blank": [
+        60,
+        50,
+        40,
+        30,
+        26,
+        22,
+        18
+      ],
+      "minQty": 50,
+      "palette": "card",
+      "methods": [
+        "uv"
+      ],
+      "methodPrices": {
+        "uv": [
+          40,
+          30,
+          22,
+          15,
+          12,
+          10,
+          8
+        ]
+      },
+      "maxPlacements": 1
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "notebook",
+      "category": "stationery",
+      "shape": "notebook",
+      "sku": "ST-A5",
+      "name": "Ежедневник A5, soft-touch",
+      "spec": "Недатированный · 272 стр. · ляссе",
+      "blank": [
+        890,
+        850,
+        800,
+        760,
+        730,
+        700,
+        670
+      ],
+      "minQty": 20,
+      "palette": "leather",
+      "methods": [
+        "engrave",
+        "uv"
+      ],
+      "methodPrices": {
+        "uv": [
+          160,
+          130,
+          105,
+          85,
+          75,
+          65,
+          55
+        ]
+      },
+      "maxPlacements": 2
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "pen",
+      "category": "stationery",
+      "shape": "pen",
+      "sku": "ST-PEN",
+      "name": "Ручка металлическая",
+      "spec": "Поворотный механизм · синие чернила",
+      "blank": [
+        140,
+        125,
+        110,
+        95,
+        88,
+        80,
+        72
+      ],
+      "minQty": 50,
+      "palette": "metal",
+      "methods": [
+        "engrave",
+        "uv"
+      ],
+      "methodPrices": {
+        "engrave": [
+          80,
+          65,
+          50,
+          38,
+          32,
+          28,
+          24
+        ],
+        "uv": [
+          70,
+          55,
+          42,
+          32,
+          28,
+          24,
+          20
+        ]
+      },
+      "maxPlacements": 1
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "shopper",
+      "category": "bags",
+      "shape": "shopper",
+      "sku": "BG-SH",
+      "name": "Шоппер хлопок 38×42 см",
+      "spec": "Плотность 140 г/м² · длинные ручки",
+      "blank": [
+        260,
+        240,
+        220,
+        195,
+        180,
+        165,
+        150
+      ],
+      "minQty": 20,
+      "palette": "bag",
+      "methods": [
+        "screen",
+        "dtf",
+        "embroidery"
+      ],
+      "maxPlacements": 2
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "backpack",
+      "category": "bags",
+      "shape": "backpack",
+      "sku": "BG-BP",
+      "name": "Рюкзак городской 20 л",
+      "spec": "Полиэстер 600D · отделение для ноутбука",
+      "blank": [
+        1650,
+        1550,
+        1480,
+        1400,
+        1350,
+        1290,
+        1230
+      ],
+      "minQty": 20,
+      "palette": "bag",
+      "methods": [
+        "embroidery",
+        "dtf",
+        "screen"
+      ],
+      "maxPlacements": 2
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "tumbler",
+      "category": "drinkware",
+      "shape": "tumbler",
+      "sku": "DW-450",
+      "name": "Термокружка 450 мл",
+      "spec": "Сталь, двойные стенки · крышка с поилкой",
+      "blank": [
+        890,
+        840,
+        790,
+        740,
+        710,
+        680,
+        650
+      ],
+      "minQty": 20,
+      "palette": "metal",
+      "methods": [
+        "engrave",
+        "uv"
+      ],
+      "methodPrices": {
+        "engrave": [
+          220,
+          180,
+          150,
+          120,
+          105,
+          95,
+          85
+        ],
+        "uv": [
+          200,
+          170,
+          140,
+          110,
+          100,
+          90,
+          80
+        ]
+      },
+      "maxPlacements": 2
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "bottle",
+      "category": "drinkware",
+      "shape": "bottle",
+      "sku": "DW-500",
+      "name": "Термобутылка 500 мл",
+      "spec": "Сталь, вакуумная изоляция · 12 ч тепла",
+      "blank": [
+        790,
+        740,
+        700,
+        660,
+        630,
+        600,
+        570
+      ],
+      "minQty": 20,
+      "palette": "metal",
+      "methods": [
+        "engrave",
+        "uv"
+      ],
+      "methodPrices": {
+        "engrave": [
+          200,
+          165,
+          135,
+          110,
+          98,
+          88,
+          78
+        ],
+        "uv": [
+          190,
+          160,
+          130,
+          105,
+          95,
+          85,
+          75
+        ]
+      },
+      "maxPlacements": 2
+    },
+    {
+      "image": "",
+      "description": "",
+      "id": "mug",
+      "category": "drinkware",
+      "shape": "mug",
+      "sku": "DW-330",
+      "name": "Кружка керамическая 330 мл",
+      "spec": "Керамика · можно в посудомойку",
+      "blank": [
+        210,
+        195,
+        180,
+        165,
+        155,
+        145,
+        135
+      ],
+      "minQty": 20,
+      "palette": "ceramic",
+      "methods": [
+        "sublimation",
+        "uv"
+      ],
+      "methodPrices": {
+        "uv": [
+          140,
+          115,
+          95,
+          75,
+          65,
+          58,
+          50
+        ]
+      },
+      "maxPlacements": 2
+    }
+  ],
+  "packs": [
+    {
+      "id": "onboarding",
+      "name": "Новый сотрудник",
+      "tag": "Welcome pack",
+      "desc": "Первый день в компании: всё, чтобы человек сразу почувствовал себя частью команды.",
+      "people": 50,
+      "items": [
+        {
+          "product": "tshirt",
+          "method": "dtf",
+          "color": 1,
+          "perKit": 1
+        },
+        {
+          "product": "notebook",
+          "method": "engrave",
+          "color": 0,
+          "perKit": 1
+        },
+        {
+          "product": "pen",
+          "method": "engrave",
+          "color": 0,
+          "perKit": 1
+        },
+        {
+          "product": "tumbler",
+          "method": "engrave",
+          "color": 0,
+          "perKit": 1
+        },
+        {
+          "product": "shopper",
+          "method": "dtf",
+          "color": 0,
+          "perKit": 1
+        }
+      ]
+    },
+    {
+      "id": "conference",
+      "name": "Конференция и форум",
+      "tag": "Event kit",
+      "desc": "Регистрация участников и раздаточный комплект: пропуск, блокнот, ручка, сумка.",
+      "people": 300,
+      "items": [
+        {
+          "product": "lanyard",
+          "method": "sublimation",
+          "color": 2,
+          "perKit": 1
+        },
+        {
+          "product": "badge",
+          "method": "uv",
+          "color": 0,
+          "perKit": 1
+        },
+        {
+          "product": "pen",
+          "method": "uv",
+          "color": 2,
+          "perKit": 1
+        },
+        {
+          "product": "shopper",
+          "method": "screen",
+          "color": 0,
+          "perKit": 1
+        }
+      ]
+    },
+    {
+      "id": "vip",
+      "name": "Подарок клиенту",
+      "tag": "VIP box",
+      "desc": "Премиальный набор для партнёров: вышитое худи, ежедневник и термобутылка.",
+      "people": 20,
+      "items": [
+        {
+          "product": "hoodie",
+          "method": "embroidery",
+          "color": 2,
+          "perKit": 1
+        },
+        {
+          "product": "notebook",
+          "method": "engrave",
+          "color": 1,
+          "perKit": 1
+        },
+        {
+          "product": "bottle",
+          "method": "engrave",
+          "color": 0,
+          "perKit": 1
+        }
+      ]
+    },
+    {
+      "id": "crew",
+      "name": "Команда ивента",
+      "tag": "Staff kit",
+      "desc": "Униформа для волонтёров и стаффа: заметно в толпе и на фото.",
+      "people": 100,
+      "items": [
+        {
+          "product": "tshirt",
+          "method": "screen",
+          "color": 11,
+          "perKit": 1
+        },
+        {
+          "product": "cap",
+          "method": "embroidery",
+          "color": 1,
+          "perKit": 1
+        },
+        {
+          "product": "lanyard",
+          "method": "sublimation",
+          "color": 7,
+          "perKit": 1
+        }
+      ]
+    }
+  ],
+  "packPeopleOptions": [
+    20,
+    50,
+    100,
+    300,
+    500
+  ]
+}
